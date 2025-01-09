@@ -51,7 +51,7 @@ microSD作成時に設定したホスト名（ここではmoode）により、
 rfriends3  :   
 http://moode.local:8000  
 MoOde :   
-htp://moode.local  
+http://moode.local  
 ```  
 以下のような画面が出たら成功です。ブラウザはローカル(現在実行中のPC)でもリモート（同一ネットワーク上のPC,MAC,スマホ等）でもOKです。  
   
