@@ -37,7 +37,7 @@ sudo apt install git
 rm -rf rfriends_moode  
 git clone https://github.com/rfriends/rfriends_moode.git  
 cd rfriends_moode  
-sh rfriends3_moode.sh  
+sh rfriends_moode.sh  
 ```  
   
 これでインストールは完了です。リターンキーを押すと再起動します。  
