@@ -95,22 +95,16 @@ Library - Album を選択すると一覧が表示されます。
   
 ## ５．その他  
   
-1)  samba  
+1) samba  
 m - Configure - System - File sharing  
-  
 SMB(Samba) ON  
-  
-   
-  
+```    
 \\moode.local でアクセスできます。  
-  
+```  
   
 2) Web SSH  
-m - Configure - System - Security  
-  
+m - Configure - System - Security   
 Web SSH ON  
-  
-   
   
 その下の「OPEN」をクリックすると、ブラウザ上でSSHができます。  
   
